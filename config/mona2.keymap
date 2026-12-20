@@ -42,6 +42,16 @@
             tapping-term-ms = <200>;
         };
 
+        // Enter 用: 長押しのときだけ修飾キー。早打ちで巻き込まないよう tap-preferred にする
+        mt_enter: mt_enter {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <250>;
+            quick-tap-ms = <200>;
+            bindings = <&kp>, <&kp>;
+        };
+
         scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
@@ -67,7 +77,7 @@
 &kp Q             &kp W         &lt 7 E           &kp R        &kp T                                         &kp Y      &kp U  &lt 5 I    &kp O    &kp P
 &kp A             &kp S         &kp D             &kp F        &kp G                          &kp MINUS      &kp H      &kp J  &kp K      &kp L    &kp INTERNATIONAL_1
 &mt LEFT_SHIFT Z  &kp X         &kp C             &kp V        &lt 4 B    &lt 6 LBKT          &kp SQT        &kp N      &kp M  &kp COMMA  &kp DOT  &lt 3 SLASH
-&kp LEFT_COMMAND  &kp LEFT_ALT  &kp LEFT_CONTROL  &lt 1 LANG2  &kp SPACE  &lt 2 LANGUAGE_1    &kp BACKSPACE  &kp ENTER                             &kp RIGHT_COMMAND
+&kp LEFT_COMMAND  &kp LEFT_ALT  &kp LEFT_CONTROL  &lt 1 LANG2  &kp SPACE  &lt 2 LANGUAGE_1    &kp BACKSPACE  &mt_enter RIGHT_ALT ENTER              &kp RIGHT_COMMAND
             >;
 
             sensor-bindings =
