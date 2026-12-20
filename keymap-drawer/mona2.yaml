@@ -41,7 +41,7 @@ layers:
   - SPACE
   - {t: LANGUAGE 1, h: arrow}
   - BACKSPACE
-  - ENTER
+  - {t: ENTER, h: RIGHT ALT}
   - RIGHT COMMAND
   num:
   - '-'
