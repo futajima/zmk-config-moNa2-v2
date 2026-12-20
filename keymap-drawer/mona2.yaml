@@ -41,8 +41,8 @@ layers:
   - SPACE
   - {t: LANGUAGE 1, h: arrow}
   - BACKSPACE
-  - {t: ENTER, h: RIGHT ALT}
-  - RIGHT COMMAND
+  - {t: ENTER, h: RIGHT COMMAND}
+  - RIGHT ALT
   num:
   - '-'
   - KP 7
