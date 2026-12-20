@@ -42,7 +42,7 @@ layers:
   - {t: LANGUAGE 1, h: arrow}
   - BACKSPACE
   - ENTER
-  - Sft+F13
+  - RIGHT COMMAND
   num:
   - '-'
   - KP 7
@@ -219,7 +219,7 @@ layers:
   - Gui+Sft+Z
   - Gui+Z
   - {t: ▽, type: trans}
-  - Gui+C
+  - {t: Gui+C, h: '8'}
   - Gui+V
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -305,7 +305,7 @@ layers:
   - Gui+Sft+Z
   - Gui+Z
   - {type: held}
-  - Gui+C
+  - {t: Gui+C, h: '8'}
   - Gui+V
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -340,6 +340,49 @@ layers:
   - LEFT CONTROL
   - {t: ▽, type: trans}
   - SPACE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '8':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
